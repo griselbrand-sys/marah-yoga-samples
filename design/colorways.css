@@ -1,0 +1,112 @@
+/* Review concepts only. Source: Kingmaker Style Guide, pp. 17-18.
+   Additional shades are documented ramp extensions, not additional brand hues. */
+:root {
+  --ink: #303C3C;
+  --moss: #5D6B6B;
+  --paper: #F1F7F7;
+  --paper-2: #D5E5E5;
+  --muted: #465454;
+  --line: #BDD7D8;
+  --accent: #F7CBCA;
+  --accent-ink: #303C3C;
+  --button: #5D6B6B;
+  --button-ink: #F1F7F7;
+  --brass: #5D6B6B;
+  --brass-deep: #465454;
+  --on-dark: #F1F7F7;
+  --sage: #BDD7D8;
+}
+:root[data-palette="copper-teal"] {
+  --ink: #0F3D3E;
+  --moss: #2E6F73;
+  --paper: #F5EEE4; /* 50% EADCC8 / 50% white, rounded */
+  --paper-2: #EADCC8;
+  --muted: #2E6F73;
+  --line: #7FB3B8;
+  --accent: #C6601F;
+  --accent-ink: #0A0F14;
+  --button: #C6601F;
+  --button-ink: #0A0F14;
+  --brass: #C6601F;
+  --brass-deep: #0F3D3E;
+  --on-dark: #EADCC8;
+  --sage: #7FB3B8;
+}
+:root[data-mode="dark"] {
+  --ink: #F1F7F7;
+  --moss: #BDD7D8;
+  --paper: #172020; /* dark extension of 5D6B6B */
+  --paper-2: #263232;
+  --muted: #BDD7D8;
+  --line: #5D6B6B;
+  --accent: #F7CBCA;
+  --accent-ink: #172020;
+  --button: #F7CBCA;
+  --button-ink: #172020;
+  --brass: #F7CBCA;
+  --brass-deep: #BDD7D8;
+  color-scheme: dark;
+}
+:root[data-palette="copper-teal"][data-mode="dark"] {
+  --ink: #EADCC8;
+  --moss: #7FB3B8;
+  --paper: #0A0F14;
+  --paper-2: #0F3D3E;
+  --muted: #7FB3B8;
+  --line: #2E6F73;
+  --accent: #C6601F;
+  --accent-ink: #0A0F14;
+  --button: #C6601F;
+  --button-ink: #0A0F14;
+  --brass: #C6601F;
+  --brass-deep: #7FB3B8;
+}
+body { font-size: 16px; }
+.site-header { position: static; }
+.site-header .wrap { padding-block: 24px; }
+.site-header::before { display: none; }
+.brand-name small { font-size: 12px; letter-spacing: .16em; }
+.mock-nav { display: flex; gap: 32px; font-size: 14px; }
+.mock-nav a, .header-link { text-decoration: none; }
+.mock-nav a:hover, .header-link:hover, .quiet-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.header-link { font-size: 14px; font-weight: 600; border-bottom: 1px solid var(--brass); padding-block: 12px; }
+.hero { padding-block: 48px 96px; }
+.hero-grid { gap: 64px; }
+.hero-copy { gap: 32px; }
+.hero h1 { font-size: clamp(3rem, 6.2vw, 5.6rem); }
+.hero h1 em { color: var(--moss); }
+.eyebrow { font-size: 14px; letter-spacing: .12em; color: var(--brass-deep); }
+.lede { font-size: 18px; line-height: 1.6; }
+.hero-photo { border-radius: 24px 24px 24px 128px; aspect-ratio: 4 / 4.5; }
+.hero-photo img { transform: none; }
+.hero-actions { gap: 24px; align-items: center; }
+.btn { min-height: 48px; padding: 16px 32px; }
+.btn-primary, .btn-primary:hover { background: var(--button); color: var(--button-ink); }
+.btn-primary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.quiet-link { color: var(--ink); font-size: 16px; padding-block: 12px; text-underline-offset: 4px; }
+.hero-facts { font-size: 14px; padding-top: 24px; }
+.next-class { left: -32px; bottom: 32px; background: var(--paper-2); border: 0; box-shadow: none; padding: 24px 32px; }
+.next-class .label { color: var(--ink); font-size: 12px; letter-spacing: .08em; }
+.next-class .label::before { display: none; }
+.next-class strong { color: var(--ink); font-size: 28px; }
+.next-class span { color: var(--ink); font-size: 14px; }
+:root[data-palette="serenity"][data-mode="light"] .next-class { background: var(--accent); }
+.practice-band { background: var(--paper-2); padding-block: 64px; }
+.practice-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: center; }
+.practice-grid h2 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 16px; }
+.practice-grid h2 em { display: block; }
+.practice-grid .eyebrow, .practice-grid h2 em { color: var(--ink); }
+.practice-grid > p { color: var(--ink); max-width: 48ch; }
+.mock-footer { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-block: 32px; color: var(--muted); font-size: 14px; }
+:focus-visible { outline-color: var(--ink); }
+@media (max-width: 800px) {
+  .mock-nav { display: none; }
+  .hero { padding-block: 32px 64px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero-copy { gap: 24px; }
+  .hero h1 { font-size: clamp(3rem, 10vw, 4.5rem); }
+  .hero-photo { aspect-ratio: 4 / 3.5; border-bottom-left-radius: 96px; }
+  .next-class { left: 16px; right: 16px; bottom: 16px; min-width: 0; padding: 16px 24px; }
+  .practice-grid { grid-template-columns: 1fr; gap: 24px; }
+  .practice-band { padding-block: 48px; }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marah Yoga | Color directions</title>
+<style>
+  :root { font-family: "Segoe UI", system-ui, sans-serif; background: #F1F3F3; color: #253333; color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .review { max-width: 1440px; margin: auto; padding: 32px; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+  h1 { font-size: clamp(24px, 4vw, 32px); margin: 8px 0; font-weight: 500; }
+  p { font-size: 14px; margin: 0; line-height: 1.5; }
+  .overline { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  a { color: inherit; text-underline-offset: 4px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 24px; margin: 24px 0; }
+  fieldset { display: flex; gap: 8px; border: 0; padding: 0; margin: 0; }
+  legend { font-size: 14px; margin-bottom: 8px; }
+  button { min-height: 44px; border: 1px solid #657575; border-radius: 8px; padding: 8px 16px; background: transparent; color: #253333; font: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { background: #253333; color: #F1F7F7; }
+  button:focus-visible, a:focus-visible { outline: 3px solid #2E6F73; outline-offset: 4px; }
+  .swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-bottom: 24px; }
+  .chip { height: 48px; border-radius: 8px; }
+  .hex { display: block; font-size: 12px; margin-top: 8px; }
+  .note { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; margin-bottom: 16px; }
+  iframe { display: block; width: 100%; height: 1120px; border: 1px solid #CDD6D6; background: #F1F7F7; border-radius: 16px; }
+  @media(max-width: 600px) { .review { padding: 24px 16px; } .swatches { grid-template-columns: repeat(3, 1fr); gap: 16px 8px; } iframe { height: 1720px; border-radius: 8px; } }
+</style>
+</head>
+<body>
+<main class="review">
+  <div class="top"><div><p class="overline">Marah Yoga · Design review</p><h1>Two ways to find your calm.</h1><p>One layout. Two color directions from the Kingmaker guide.</p></div><a href="../">Back to website samples</a></div>
+  <div class="controls">
+    <fieldset><legend>Color direction</legend><button type="button" data-palette="serenity" aria-pressed="true">Serenity</button><button type="button" data-palette="copper-teal" aria-pressed="false">Copper Teal</button></fieldset>
+    <fieldset><legend>Appearance</legend><button type="button" data-mode="light" aria-pressed="true">Light</button><button type="button" data-mode="dark" aria-pressed="false">Dark</button></fieldset>
+  </div>
+  <div id="swatches" class="swatches" aria-label="Source palette colors"></div>
+  <div class="note"><p id="mood" aria-live="polite">Serenity · Soft aqua, a touch of blush. Airy and soothing.</p><p id="source">Guide p. 17 · Serenity</p><a id="open-preview" href="preview.html?palette=serenity&amp;mode=light" target="_blank" rel="noopener">Open full preview</a></div>
+  <iframe id="preview" src="preview.html?palette=serenity&amp;mode=light" title="Serenity light website mockup"></iframe>
+</main>
+<script>
+  const palettes = {
+    serenity: {name: 'Serenity', colors: ['#F7CBCA','#DDD3D3','#F1F7F7','#D5E5E5','#BDD7D8','#5D6B6B'], mood: 'Soft aqua, a touch of blush. Airy and soothing.', source: 'Guide p. 17 · Serenity'},
+    'copper-teal': {name: 'Copper Teal', colors: ['#0A0F14','#0F3D3E','#2E6F73','#7FB3B8','#EADCC8','#C6601F'], mood: 'Deep teal, warm copper. Grounded and welcoming.', source: 'Guide p. 18 · Teal Copper'}
+  };
+  const query = new URLSearchParams(location.search);
+  let palette = query.get('palette') === 'copper-teal' ? 'copper-teal' : 'serenity';
+  let mode = query.get('mode') === 'dark' ? 'dark' : 'light';
+  function update() {
+    const selected = palettes[palette];
+    document.querySelectorAll('[data-palette]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.palette === palette)));
+    document.querySelectorAll('[data-mode]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+    const swatches = document.getElementById('swatches');
+    swatches.replaceChildren(...selected.colors.map(hex => {
+      const item = document.createElement('div');
+      const chip = document.createElement('div'); chip.className = 'chip'; chip.style.backgroundColor = hex; chip.setAttribute('aria-hidden', 'true');
+      const label = document.createElement('span'); label.className = 'hex'; label.textContent = hex;
+      item.append(chip, label); return item;
+    }));
+    document.getElementById('mood').textContent = selected.name + ' · ' + selected.mood;
+    document.getElementById('source').textContent = selected.source;
+    const url = 'preview.html?palette=' + palette + '&mode=' + mode;
+    document.getElementById('preview').src = url;
+    document.getElementById('preview').title = selected.name + ' ' + mode + ' website mockup';
+    document.getElementById('open-preview').href = url;
+    history.replaceState(null, '', '?palette=' + palette + '&mode=' + mode);
+  }
+  document.querySelectorAll('[data-palette]').forEach(button => button.addEventListener('click', () => { palette = button.dataset.palette; update(); }));
+  document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => { mode = button.dataset.mode; update(); }));
+  const preview = document.getElementById('preview');
+  function resizePreview() {
+    const body = preview.contentDocument && preview.contentDocument.body;
+    if (body) preview.style.height = body.scrollHeight + 2 + 'px';
+  }
+  preview.addEventListener('load', () => {
+    resizePreview();
+    preview.contentDocument.fonts.ready.then(resizePreview);
+  });
+  window.addEventListener('resize', resizePreview);
+  update();
+</script>
+</body>
+</html>

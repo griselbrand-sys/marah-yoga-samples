@@ -84,6 +84,6 @@ Complete three-website verification:
 - Mobile menus opened/closed correctly and booking demo notices worked in both new websites. Desktop/mobile opening views and themed classes/contact sections were rendered and visually reviewed.
 - `git diff --check` passed. Original content/disclosures and demo-only forms/booking behavior are preserved.
 
-Publication target: this repository's existing `main` branch / GitHub Pages site. The initial headline/design-review revision was pushed as `82061c4`; the three-website expansion is a subsequent revision. Check the latest Pages deployment when picking up this commit; the Codex chat reports the observed publication result.
+Published to the existing `main` branch / GitHub Pages site. Initial headline/design-review revision: `82061c4`. Complete three-website source revision: `43dd290`; its [Pages deployment](https://github.com/griselbrand-sys/marah-yoga-samples/actions/runs/46788408518) completed successfully. Codex verified HTTP 200 and current headline/palette content on all 9 live hub/Starter/Standard-home URLs on 2026-12-02. This handoff-only update follows that source deployment.
 
 This file is the persistent handoff, not evidence that Claude has already reviewed or executed anything. Claude's first action is the review/pickup above. There was no pre-existing handoff in this repository; `CLAUDE.md` now points here so future Claude sessions find the shared context.

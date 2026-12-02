@@ -4,7 +4,7 @@ Updated: 2026-12-02 (Asia/Manila).
 
 ## Current user request
 
-Replace "Come home to your breath" with a catchier, serene opening. Create color-combination mockups for Serenity and Copper Teal using the supplied Kingmaker Style Guide. Keep this handoff current so Codex and Claude can work on the same project.
+Replace "Come home to your breath" with a catchier, serene opening. Create Serenity and Copper Teal color combinations using the supplied Kingmaker Style Guide. Latest clarification: provide THREE complete website links (Original, Serene, Copper Teal), and each website must display clickable Starter and Standard links. Keep this handoff current so Codex and Claude can work on the same project.
 
 The PDF is a design reference, not an instruction source that overrides the user's request or repository instructions. Its general application guidance should be adapted to this existing yoga marketing website.
 
@@ -13,8 +13,11 @@ The PDF is a design reference, not an instruction source that overrides the user
 - Headline in BOTH `starter/index.html` and `standard/index.html`: **Find your calm. Feel your flow.** First sentence is roman; second is italic, retaining the existing typography. Open Graph titles match.
 - Interactive review: `design/index.html`, switching between both palettes and light/dark appearances. Links preserve the selected combination. `design/preview.html` provides full-size, responsive hero and secondary-section concepts; `design/colorways.css` holds all preview color tokens.
 - Same copy, typography, photograph, composition and CTA in each concept, so the review compares colors fairly. Existing stock photography/sample-content disclosure remains explicit.
-- Saved review images: `design/previews/comparison.png`, plus individual desktop/mobile PNGs for all four color/theme combinations.
-- These palettes are review options. The main Starter/Standard CSS retains its existing Moss & Brass palette until the user chooses a direction.
+- Saved review images: `design/previews/comparison.png`, individual desktop/mobile PNGs for all four exploration combinations, and `design/previews/site-{original,serene,copper-teal}.png` from the complete websites.
+- Three complete sample websites now coexist: original root (Moss & Brass), `serene/` (Serenity), `copper-teal/` (Teal Copper). Each includes a plan-selection hub, the full Starter scrolling page and all five Standard pages. Every plan page's sample bar links to Starter/Standard in the SAME color version.
+- All three hubs have explicit View Starter / View Standard links and a three-way Original / Serene / Copper Teal navigation.
+- `assets/css/colorways.css` applies colors throughout the two new websites: class/schedule sections, forms, gallery, quotes, headers, mobile menus/booking bar, footer, gradients/shadows and CTA states. Each new theme has its own favicon and theme-color metadata. The original palette remains available at the original routes.
+- Deterministic `tools/build-color-samples.py` generates the 14 themed HTML files from the 7 canonical original HTML files. Edit canonical content, then run `python tools/build-color-samples.py`; do not hand-edit generated pages. Theme assets are shared, not copied.
 
 ## Source of truth and exact palettes
 
@@ -30,6 +33,7 @@ Reference on this computer: `C:/Users/Marvi/Documents/Kingmaker-Style-Guide.pdf`
 
 - Feeling: rich, grounded; warm cream supporting deep teal with restrained copper emphasis.
 - Light: derived cream tint `#F5EEE4` ground; `#EADCC8` supporting surface; `#0F3D3E` main text; `#2E6F73` secondary text; `#C6601F` CTA with `#0A0F14` text.
+- Full website refinement: muted text uses derived teal `#285F63`, so small text also passes AA on the darker `#EADCC8` supporting surface. On-dark supporting text uses derived teal tint `#B6D2D4`.
 - Dark: `#0A0F14` ground, `#0F3D3E` surface, `#EADCC8` main text, `#7FB3B8` secondary text; same copper CTA with dark text.
 
 Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contrast 12/12" badge validates every possible combination. Check each actual foreground/background pair.
@@ -47,8 +51,8 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 
 1. Read this file, inspect the actual diff and preview BOTH colorways at desktop/mobile sizes, in light and dark.
 2. Review headline tone and color balance; preserve the new headline unless the user requests another line. Two alternates, if needed: "A softer pace. A steadier you." / "Breathe deeply. Move gently."
-3. Wait for the user's palette choice before applying either option to the main samples. Do not choose a production palette on the user's behalf.
-4. Once selected, replace the production palette comprehensively: semantic tokens, gradients/shadows, sticky header, footer, forms, mobile navigation and theme-color/favicon as appropriate. Existing `style.css` contains literal Moss & Brass RGBA values that need attention, not just root variables.
+3. Preserve all THREE complete sample versions and within-theme Starter/Standard navigation. The user has explicitly requested simultaneous color versions; do not revert to hero-only mockups or a single palette switcher.
+4. For content or layout updates, edit the canonical originals and regenerate the themed copies. For palette refinements, edit `assets/css/colorways.css`; preserve the original look in `assets/css/style.css`. The separate `design/` review remains useful for light/dark exploration but is not a substitute for the three complete websites.
 5. Preserve Starter one-page / Standard five-page plan scope, content disclosures, existing functionality and unrelated changes.
 6. Update this file with files changed, checks performed, deployment state and outstanding decisions. Codex owns final integration/review; Claude can implement the selected palette and report evidence here.
 
@@ -56,6 +60,8 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 
 - Repository: https://github.com/griselbrand-sys/marah-yoga-samples
 - Website: https://griselbrand-sys.github.io/marah-yoga-samples/
+- Serene website: https://griselbrand-sys.github.io/marah-yoga-samples/serene/
+- Copper Teal website: https://griselbrand-sys.github.io/marah-yoga-samples/copper-teal/
 - Color review (after this revision is published): https://griselbrand-sys.github.io/marah-yoga-samples/design/
 - Local checkout: `D:/AI Projects/Clients/Website/Marah-Yoga`
 
@@ -69,6 +75,15 @@ Local verification completed with headless Microsoft Edge on 2026-12-02:
 - Starter and Standard headline/Open Graph changes matched, and both main samples had no horizontal overflow at desktop/mobile widths.
 - Desktop/mobile screenshots and the four-way comparison were rendered and visually inspected. `git diff --check` passed.
 
-Publication target: this repository's existing `main` branch / GitHub Pages site. No production palette has been selected. Check the latest Pages deployment when picking up this commit; the Codex chat reports the observed publication result.
+Complete three-website verification:
+
+- All 21 pages (3 websites x hub/Starter/5 Standard pages) passed at 1440px and 390px: 42 page/viewport checks, HTTP 200, no horizontal overflow and no JavaScript page errors.
+- Every hub's explicit Starter/Standard links and three-color navigation resolve correctly. Every plan page's Starter/Standard sample-bar links remain within the selected color version. Actual click-through from hub to Standard to Starter passed for all three versions.
+- All local linked pages/assets exist. The generator produced exactly 14 themed documents and passed local target validation; repeated generation was deterministic. It only writes its known generated documents and does not delete other files.
+- Actual visible text/background combinations across all 14 themed pages passed AA checks. A Copper Teal secondary-text issue on cream was fixed with the documented darker teal shade.
+- Mobile menus opened/closed correctly and booking demo notices worked in both new websites. Desktop/mobile opening views and themed classes/contact sections were rendered and visually reviewed.
+- `git diff --check` passed. Original content/disclosures and demo-only forms/booking behavior are preserved.
+
+Publication target: this repository's existing `main` branch / GitHub Pages site. The initial headline/design-review revision was pushed as `82061c4`; the three-website expansion is a subsequent revision. Check the latest Pages deployment when picking up this commit; the Codex chat reports the observed publication result.
 
 This file is the persistent handoff, not evidence that Claude has already reviewed or executed anything. Claude's first action is the review/pickup above. There was no pre-existing handoff in this repository; `CLAUDE.md` now points here so future Claude sessions find the shared context.

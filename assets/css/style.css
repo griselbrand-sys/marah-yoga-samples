@@ -44,6 +44,11 @@ a { color: inherit; }
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
 .narrow { max-width: 760px; }
+.color-links, .plan-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.color-links { margin-bottom: 32px; }
+.plan-links { margin-top: 24px; }
+.color-links a, .plan-links a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 8px; text-underline-offset: 6px; }
+.color-links a[aria-current="page"] { font-weight: 600; text-decoration-thickness: 2px; }
 
 /* ---------- Type ---------- */
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }

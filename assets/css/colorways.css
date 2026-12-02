@@ -1,0 +1,90 @@
+/* Complete light-theme samples. Kingmaker Serenity p.17 / Teal Copper p.18.
+   Loaded only by generated serene/ and copper-teal/ websites. */
+:root[data-palette="serenity"] {
+  --ink: #303C3C;
+  --night: #172020;
+  --moss: #5D6B6B;
+  --sage: #BDD7D8;
+  --linen: #DDD3D3;
+  --brass: #5D6B6B;
+  --brass-deep: #465454;
+  --paper: #F1F7F7;
+  --paper-2: #D5E5E5;
+  --line: #BDD7D8;
+  --muted: #465454;
+  --on-dark: #F1F7F7;
+  --on-dark-muted: #BDD7D8;
+  --accent: #F7CBCA;
+  --accent-ink: #303C3C;
+  --cta: #5D6B6B;
+  --cta-ink: #F1F7F7;
+  --dark-accent: #F7CBCA;
+  --paper-rgb: 241, 247, 247;
+  --shadow-rgb: 48, 60, 60;
+  --glow-rgb: 189, 215, 216;
+  --field-border: #5D6B6B;
+}
+:root[data-palette="copper-teal"] {
+  --ink: #0F3D3E;
+  --night: #0A0F14;
+  --moss: #2E6F73;
+  --sage: #7FB3B8;
+  --linen: #EADCC8;
+  --brass: #C6601F;
+  --brass-deep: #934515; /* copper ramp extension for small text on cream */
+  --paper: #F5EEE4; /* cream ramp tint */
+  --paper-2: #EADCC8;
+  --line: #7FB3B8;
+  --muted: #285F63; /* teal ramp shade, AA on both cream surfaces */
+  --on-dark: #EADCC8;
+  --on-dark-muted: #B6D2D4; /* teal ramp tint for small text on deep teal */
+  --accent: #C6601F;
+  --accent-ink: #0A0F14;
+  --cta: #C6601F;
+  --cta-ink: #0A0F14;
+  --dark-accent: #EADCC8;
+  --paper-rgb: 245, 238, 228;
+  --shadow-rgb: 15, 61, 62;
+  --glow-rgb: 127, 179, 184;
+  --field-border: #2E6F73;
+}
+.btn-primary { background: var(--cta); color: var(--cta-ink); }
+.btn-primary:hover { background: var(--ink); color: var(--on-dark); }
+.btn-brass { background: var(--accent); color: var(--accent-ink); }
+.btn-brass:hover { background: var(--linen); color: var(--ink); }
+.site-header::before { background: rgba(var(--paper-rgb), .94); }
+.hero-sun { background: radial-gradient(circle, rgba(var(--glow-rgb), .5), rgba(var(--glow-rgb), 0) 65%); }
+.next-class { background: var(--paper-2); box-shadow: 0 24px 48px -24px rgba(var(--shadow-rgb), .35); }
+[data-palette="serenity"] .next-class { background: var(--accent); }
+.next-class .label { color: var(--ink); }
+.next-class .label::before { background: var(--moss); box-shadow: 0 0 0 4px rgba(var(--glow-rgb), .3); animation: none; }
+.sample-bar a[aria-current="page"], .sample-bar strong { color: var(--dark-accent); }
+.band-dark .eyebrow, .band-dark .stars, .site-footer .footer-salamat em, .site-footer a:hover { color: var(--dark-accent); }
+.band-dark .slot .book { color: var(--dark-accent); border-color: var(--dark-accent); }
+.band-dark .slot .book:hover { background: var(--dark-accent); color: var(--night); }
+.band-dark .card { background: rgba(var(--paper-rgb), .04); border-color: rgba(var(--paper-rgb), .2); }
+.band-dark .card .price, .band-dark .day, .band-dark .day:last-child, .footer-bottom { border-color: rgba(var(--paper-rgb), .2); }
+.quote.feature, .map-card { background: var(--ink); color: var(--on-dark); border-color: var(--ink); }
+.quote.feature .stars { color: var(--dark-accent); }
+.quote.feature .avatar { background: var(--accent); color: var(--accent-ink); }
+.quote figcaption span, .chip { opacity: 1; }
+.stars { color: var(--brass-deep); }
+.form-card { box-shadow: 0 40px 80px -48px rgba(var(--shadow-rgb), .4); }
+.field input, .field select, .field textarea, .pills span { background: var(--paper); border-color: var(--field-border); }
+.field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: 1; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--ink); box-shadow: 0 0 0 4px rgba(var(--glow-rgb), .35); }
+.pills input:checked + span { background: var(--ink); color: var(--on-dark); border-color: var(--ink); }
+.mosaic figcaption { background: rgba(var(--paper-rgb), .96); color: var(--ink); }
+.book-bar { background: rgba(var(--paper-rgb), .96); }
+.hub .hub-card { background: var(--paper-2); }
+.hub .hub-card:hover { box-shadow: 0 40px 80px -48px rgba(var(--shadow-rgb), .35); }
+[data-palette="serenity"] .hub-card:first-child { background: var(--accent); }
+.map-card .btn-ghost { color: var(--on-dark); }
+.map-card .btn-ghost:hover { background: var(--on-dark); color: var(--ink); }
+.map-card .eyebrow { color: var(--on-dark-muted); }
+.btn { min-height: 44px; }
+.sample-bar nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.step .n { color: var(--brass-deep); }
+.link-arrow:hover { color: var(--ink); }
+:focus-visible, .pills input:focus-visible + span { outline-color: var(--moss); }
+.band-dark :focus-visible, .site-footer :focus-visible, .sample-bar :focus-visible { outline-color: var(--on-dark); }

@@ -68,5 +68,13 @@
   </section>
 </main>
 <footer class="mock-footer wrap"><span>Marah Yoga</span><span>Design mockup · Sample content and photography</span></footer>
+<script>
+  const themeDirectory = document.documentElement.dataset.palette === 'copper-teal' ? 'copper-teal' : 'serene';
+  document.querySelectorAll('a[href]').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href.startsWith('../standard/') || href.startsWith('../starter/')) link.href = '../' + themeDirectory + '/' + href.slice(3);
+  });
+  document.querySelector('.brand').href = '../' + themeDirectory + '/';
+</script>
 </body>
 </html>

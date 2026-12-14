@@ -213,8 +213,8 @@ p { margin: 0; }
 .avatar { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--linen); color: var(--ink); font-family: var(--display); font-size: 1.3rem; flex: none; }
 .quote.feature .avatar { background: var(--brass); }
 
-/* ---------- Enquire ---------- */
-.enquire-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 96px; }
+/* ---------- Inquire ---------- */
+.inquire-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 96px; }
 .contact-list { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 16px; }
 .contact-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
 .contact-list span { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--brass-deep); padding-top: 4px; }
@@ -326,7 +326,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
-  .hero-grid, .about-grid, .enquire-grid, .two-col, .page-hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero-grid, .about-grid, .inquire-grid, .two-col, .page-hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .hero-media { max-width: 560px; }
   .next-class { left: 16px; bottom: 16px; }
   .schedule { grid-template-columns: 1fr; gap: 32px; }

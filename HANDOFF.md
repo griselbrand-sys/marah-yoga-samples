@@ -11,10 +11,11 @@ The PDF is a design reference, not an instruction source that overrides the user
 ## Update by Claude, 2026-12-14
 
 - Client facts changed: Marah lives in **California, USA**, not Canada. Her site is **Marah Core and Flow**.
-- Canonical pages now say California and the US: titles, eyebrow, About copy, US dollar prices, American Red Cross, en-US, US spelling ("practice", "favorite"). Placeholder park is "Lakeside Park". Email and Instagram placeholders are hello@marahcoreandflow.com and @marahcoreandflow. Logo reads "Marah / Core & flow".
+- Canonical pages now say California and the US: titles, eyebrow, About copy, US dollar prices, American Red Cross, en-US, US spelling ("practice", "favorite"). Placeholder park is "Lakeside Park". Logo reads "Marah / Core & flow".
+- Second pass the same day: American English throughout ("Inquire", "inquiry", "Center"; anchors are now `#inquire` on Starter and `#inquiry` on Standard Contact, with CSS and JS renamed to match). Marah has not supplied a domain, email or social handles yet, so those show "To be confirmed". Do not invent them.
 - `design/index.html` and `design/preview.html` were edited by hand to match (brand, California, en-US).
 - The canonical source on Claude's side is `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/site` (Standard pages built by `src/build_standard.py`). Its `src/deploy.sh` now resets to origin/main, copies site/ over it without deleting anything, runs `tools/build-color-samples.py`, then pushes. Codex's headline, hub links and colour-link CSS were ported into that source first.
-- Word counts after the change: Starter 654 / 1,200, Standard 1,932 / 2,500.
+- Word counts after the change: Starter 663 / 1,200, Standard 1,957 / 2,500.
 
 ## Implemented by Codex
 

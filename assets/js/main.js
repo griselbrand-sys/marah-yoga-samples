@@ -81,7 +81,7 @@
     });
   });
 
-  // Enquiry form (demo: nothing is sent).
+  // Inquiry form (demo: nothing is sent).
   document.querySelectorAll('form[data-demo]').forEach(function (form) {
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();

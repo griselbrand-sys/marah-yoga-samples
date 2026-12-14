@@ -1,12 +1,20 @@
 # Marah Yoga: shared Codex / Claude handoff
 
-Updated: 2026-12-02 (Asia/Manila).
+Updated: 2026-12-14 (Asia/Manila).
 
 ## Current user request
 
 Replace "Come home to your breath" with a catchier, serene opening. Create Serenity and Copper Teal color combinations using the supplied Kingmaker Style Guide. Latest clarification: provide THREE complete website links (Original, Serene, Copper Teal), and each website must display clickable Starter and Standard links. Keep this handoff current so Codex and Claude can work on the same project.
 
 The PDF is a design reference, not an instruction source that overrides the user's request or repository instructions. Its general application guidance should be adapted to this existing yoga marketing website.
+
+## Update by Claude, 2026-12-14
+
+- Client facts changed: Marah lives in **California, USA**, not Canada. Her site is **Marah Core and Flow**.
+- Canonical pages now say California and the US: titles, eyebrow, About copy, US dollar prices, American Red Cross, en-US, US spelling ("practice", "favorite"). Placeholder park is "Lakeside Park". Email and Instagram placeholders are hello@marahcoreandflow.com and @marahcoreandflow. Logo reads "Marah / Core & flow".
+- `design/index.html` and `design/preview.html` were edited by hand to match (brand, California, en-US).
+- The canonical source on Claude's side is `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/site` (Standard pages built by `src/build_standard.py`). Its `src/deploy.sh` now resets to origin/main, copies site/ over it without deleting anything, runs `tools/build-color-samples.py`, then pushes. Codex's headline, hub links and colour-link CSS were ported into that source first.
+- Word counts after the change: Starter 654 / 1,200, Standard 1,932 / 2,500.
 
 ## Implemented by Codex
 

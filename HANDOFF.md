@@ -87,7 +87,7 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 - Edit public preview copy and structure in `tools/build-previews.py`, then run it with Python 3.9+. It only renders the new preview pages and gallery. Styling, behavior, local fonts, cover screenshots and [sources](previews/SOURCES.md) live under `previews/`. The older sample generator and all original sample routes are unchanged.
 - Each review page has five navigation links, six sections, 3–8 photos, under 660 words including expanded answers and one inquiry form. The form validates and displays a local preview without sending or storing entries. All contact, booking and domain details are unconfirmed on these pages. Pages request no indexing.
 - Local checks in Edge at 1440 × 900 and 390 × 844 included visual review of opening and full-page screenshots, links and fragment targets, image loading, JavaScript errors, overflow, 44px targets, keyboard focus, menu and accordion controls, gallery controls, form validation and demo submission. Axe WCAG A/AA checks passed. Sampled background pixels behind text on all Open Air slides after strengthening mobile contrast. Additional width checks at 320, 768, 1001 and 1280px passed.
-- Publication check pending the GitHub Pages build.
+- GitHub Pages deployed `56688a6` from main. The gallery and all five URLs returned HTTP 200 with HTML matching the local build. A shared stock image returned a transient 503 during the first browser pass. The image returned 200 on recheck and the full live browser suite passed on rerun. Both staged and working tree `git diff --check` passed.
 
 ## Earlier pickup notes (color samples, still valid for how the repo works)
 

@@ -1,12 +1,23 @@
-# Marah Yoga: shared Codex / Claude handoff
+# Marah Core and Flow: shared Codex / Claude handoff
 
-Updated: 2026-12-14 (Asia/Manila).
+Updated: 2026-12-15 (Asia/Manila). Read this first, then the "Next pickup" list.
 
-## Current user request
+## Status on 2026-12-15 (start here)
 
-Replace "Come home to your breath" with a catchier, serene opening. Create Serenity and Copper Teal color combinations using the supplied Kingmaker Style Guide. Latest clarification: provide THREE complete website links (Original, Serene, Copper Teal), and each website must display clickable Starter and Standard links. Keep this handoff current so Codex and Claude can work on the same project.
+The project has moved from samples to a real build.
 
-The PDF is a design reference, not an instruction source that overrides the user's request or repository instructions. Its general application guidance should be adapted to this existing yoga marketing website.
+- **Marah chose the Starter package and signed the agreement.** Build only the Starter site: **one scrolling page, up to 6 sections, up to 12 images and 1,200 words, one inquiry form plus a link to her existing booking tool.** Standard, Serene and Copper Teal stay online as samples only; do not extend them.
+- **Work starts when Marvin confirms her payment has arrived.** Ask him if unsure.
+- **Design previews:** the agreement promises five homepage previews. The **two designs Marah has already seen count toward the five, so three new Starter homepage previews are due first.** Ask Marvin which two she saw. Revisions are unlimited within that scope.
+- **Also promised:** a simple content editor (CMS) for her classes, schedule, prices and photos at no subscription cost; desktop and mobile layouts; search basics (titles, descriptions, image alt text, sitemap, Google Search Console once she grants access); connecting her domain with HTTPS; launch checks of every link and the form; a 30-minute handover. Anything else (extra pages, booking calendar setup, payments, newsletter, copywriting, logo) is paid extra: tell Marvin, do not build it.
+- **Her real content has arrived.** Marvin's private copy of her questionnaire is outside this public repo, on his computer at `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/client/questionnaire-answers.md` (PDF beside it). Use it for the copy. Summary of what it says:
+  - Site name "Marah | Core & Flow". She teaches **yoga and Mat Pilates** in the **San Gabriel Valley, California**: private 1-on-1 (in-home or private studio) and small groups.
+  - 7 years teaching yoga, 3 years Mat Pilates, 200-hour Ashtanga-Vinyasa training, Registered Yoga Teacher (RYT) with Yoga Alliance.
+  - Visitors should send a message or booking inquiry first. Availability Monday to Saturday, 7am to 7pm.
+  - Photos come from her Instagram and Facebook and her phone; she will send her logo.
+  - Style: warm, grounding, calm, welcoming; not clinical or flashy. Colors: warm cream / ivory and soft beige backgrounds, espresso / warm brown text and accents, light sage green, muted blush pink accent.
+- **Contact details:** her inquiry email and social handles are in the questionnaire. Put them on the site only when building her real Starter page, not in this handoff. No domain yet.
+- **Do not commit private documents.** The proposal, agreement, invoices, payment details and Marvin's address live only in Marvin's project folder, never in this public repo.
 
 ## Update by Claude, 2026-12-14
 
@@ -54,9 +65,16 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 - Body text >= 4.5:1; large display text >= 3:1; meaningful controls/focus >= 3:1. Avoid low-contrast pink or copper body text.
 - Use the 4/8 spacing scale, 44px minimum targets, visible keyboard focus, and a clear primary action.
 - Source layout is plain HTML/CSS/JS. No framework, install or build step is needed.
-- All Toronto details, experience, schedules, prices, reviews and stock-photo portraits remain sample claims pending Marah's confirmation. Do not present them as newly verified facts.
+- Until her real content replaces it, the sample text, schedules, prices, reviews and stock-photo portraits are placeholders. Replace them with her questionnaire answers; do not invent credentials, prices or reviews she has not given.
 
-## Claude's next pickup
+## Next pickup (Codex or Claude)
+
+1. Confirm with Marvin that payment has arrived and which two designs Marah already saw.
+2. Make **three new Starter homepage previews** for Marah Core and Flow using her real copy and her earthy palette (cream, beige, espresso, sage, blush). Keep each to the Starter scope above. Suggested home: a new folder such as `previews/` with its own index, so the existing samples stay untouched.
+3. Once she picks one, build the real Starter page with her content, photos and logo; add the content editor; then do search basics, domain, HTTPS and launch checks.
+4. Update this file after material work: what changed, checks run, deployment state, open questions.
+
+## Earlier pickup notes (color samples, still valid for how the repo works)
 
 1. Read this file, inspect the actual diff and preview BOTH colorways at desktop/mobile sizes, in light and dark.
 2. Review headline tone and color balance; preserve the new headline unless the user requests another line. Two alternates, if needed: "A softer pace. A steadier you." / "Breathe deeply. Move gently."
@@ -72,7 +90,7 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 - Serene website: https://griselbrand-sys.github.io/marah-yoga-samples/serene/
 - Copper Teal website: https://griselbrand-sys.github.io/marah-yoga-samples/copper-teal/
 - Color review (after this revision is published): https://griselbrand-sys.github.io/marah-yoga-samples/design/
-- Local checkout: `D:/AI Projects/Clients/Website/Marah-Yoga`
+- Claude's working copy: `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/.deploy` (a clone of this repo). Its sources in `site/` and `src/` mirror the canonical pages here; this repo is the source of truth.
 
 ## Verification and publication
 

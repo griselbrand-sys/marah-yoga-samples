@@ -7,8 +7,8 @@ Updated: 2026-12-15 (Asia/Manila). Read this first, then the "Next pickup" list.
 The project has moved from samples to a real build.
 
 - **Marah chose the Starter package and signed the agreement.** Build only the Starter site: **one scrolling page, up to 6 sections, up to 12 images and 1,200 words, one inquiry form plus a link to her existing booking tool.** Standard, Serene and Copper Teal stay online as samples only; do not extend them.
-- **Work starts when Marvin confirms her payment has arrived.** Ask him if unsure.
-- **Design previews:** the agreement promises five homepage previews. The **two designs Marah has already seen count toward the five, so three new Starter homepage previews are due first.** Ask Marvin which two she saw. Revisions are unlimited within that scope.
+- **Marvin cleared the start of work.** He confirmed Serene and Copper Teal were two colorways of one design Marah saw. He requested five fresh Starter previews. That supersedes the earlier three-preview pickup note in AGENTS.md. Keep all older samples intact.
+- **Five fresh previews are ready for review.** The remaining decision is which design Marah wants to develop. Revisions within the selected direction and Starter scope are unlimited until approval.
 - **Also promised:** a simple content editor (CMS) for her classes, schedule, prices and photos at no subscription cost; desktop and mobile layouts; search basics (titles, descriptions, image alt text, sitemap, Google Search Console once she grants access); connecting her domain with HTTPS; launch checks of every link and the form; a 30-minute handover. Anything else (extra pages, booking calendar setup, payments, newsletter, copywriting, logo) is paid extra: tell Marvin, do not build it.
 - **Her real content has arrived.** Marvin's private copy of her questionnaire is outside this public repo, on his computer at `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/client/questionnaire-answers.md` (PDF beside it). Use it for the copy. Summary of what it says:
   - Site name "Marah | Core & Flow". She teaches **yoga and Mat Pilates** in the **San Gabriel Valley, California**: private 1-on-1 (in-home or private studio) and small groups.
@@ -69,10 +69,25 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 
 ## Next pickup (Codex or Claude)
 
-1. Confirm with Marvin that payment has arrived and which two designs Marah already saw.
-2. Make **three new Starter homepage previews** for Marah Core and Flow using her real copy and her earthy palette (cream, beige, espresso, sage, blush). Keep each to the Starter scope above. Suggested home: a new folder such as `previews/` with its own index, so the existing samples stay untouched.
-3. Once she picks one, build the real Starter page with her content, photos and logo; add the content editor; then do search basics, domain, HTTPS and launch checks.
-4. Update this file after material work: what changed, checks run, deployment state, open questions.
+1. Marvin shares the [comparison gallery](https://griselbrand-sys.github.io/marah-yoga-samples/previews/) and collects one preferred direction and a consolidated change list. Do not assume approval or that these are the contractual replacement round.
+2. Request original logo files, up to 12 approved photos, permission to show any students, existing booking URL, domain choice, approved public contact links, and any schedule or pricing updates. Ask for account invitations when needed. Keep all private responses outside Git.
+3. Build the selected single production page. Connect the inquiry service and existing booking link, confirm privacy copy, configure the subscription-free editor, complete search and domain setup, test delivery and links, and arrange handover. Never use live inquiry data to test.
+4. Keep this handoff current. Separately update the private project through the paired tracker workflow.
+
+## Starter preview delivery, 2026-12-15
+
+| Preview | Direction | Review URL |
+| --- | --- | --- |
+| 1 | Morning Light, an ivory layout with an arched photo | [Preview 1](https://griselbrand-sys.github.io/marah-yoga-samples/previews/1/) |
+| 2 | Open Air, a forest backdrop with manual photo controls | [Preview 2](https://griselbrand-sys.github.io/marah-yoga-samples/previews/2/) |
+| 3 | Soft Bloom, blush and paired portraits | [Preview 3](https://griselbrand-sys.github.io/marah-yoga-samples/previews/3/) |
+| 4 | Studio Rhythm, a sage layout with desktop side navigation | [Preview 4](https://griselbrand-sys.github.io/marah-yoga-samples/previews/4/) |
+| 5 | Afterglow, espresso with a two-photo spread | [Preview 5](https://griselbrand-sys.github.io/marah-yoga-samples/previews/5/) |
+
+- Edit public preview copy and structure in `tools/build-previews.py`, then run it with Python 3.9+. It only renders the new preview pages and gallery. Styling, behavior, local fonts, cover screenshots and [sources](previews/SOURCES.md) live under `previews/`. The older sample generator and all original sample routes are unchanged.
+- Each review page has five navigation links, six sections, 3–8 photos, under 660 words including expanded answers and one inquiry form. The form validates and displays a local preview without sending or storing entries. All contact, booking and domain details are unconfirmed on these pages. Pages request no indexing.
+- Local checks in Edge at 1440 × 900 and 390 × 844 included visual review of opening and full-page screenshots, links and fragment targets, image loading, JavaScript errors, overflow, 44px targets, keyboard focus, menu and accordion controls, gallery controls, form validation and demo submission. Axe WCAG A/AA checks passed. Sampled background pixels behind text on all Open Air slides after strengthening mobile contrast. Additional width checks at 320, 768, 1001 and 1280px passed.
+- Publication check pending the GitHub Pages build.
 
 ## Earlier pickup notes (color samples, still valid for how the repo works)
 

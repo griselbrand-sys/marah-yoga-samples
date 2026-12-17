@@ -1,5 +1,12 @@
 # Marah | Core & Flow · Starter website
 
+## December 18, 2026 · Current review
+
+Marah selected Open Air. The [responsive review](open-air/) uses eight approved photographs and the supplied logo. The preview is public with noindex and a demonstration form. Keep it separate from the original samples and production. Review the client feedback before launch. The older status below is historical.
+
+Use message-based scheduling for now. Connect an existing booking link if supplied. Production still needs a tested inbox, editable CMS, hosting, DNS, HTTPS, search checks, approval and handover. Keep project records private.
+
+
 Marvin approved this development plan on December 17, 2026. **Marah’s design choice is still open.** Wait for her preferred preview and one consolidated change list before starting production.
 
 This file is the public requirements reference for Codex and Claude. See [HANDOFF.md](HANDOFF.md) for implementation history and the next action. Keep the agreement, operational checklist, approvals, correspondence and source assets in the private project. Confirm any change of scope with Marvin in writing before implementation.

@@ -1,5 +1,12 @@
 # Marah Core and Flow: shared Codex / Claude handoff
 
+## December 18, 2026 · Current review
+
+Marah selected Open Air. The [responsive review](open-air/) uses eight approved photographs and the supplied logo. The preview is public with noindex and a demonstration form. Keep it separate from the original samples and production. Review the client feedback before launch. The older status below is historical.
+
+Use message-based scheduling for now. Connect an existing booking link if supplied. Production still needs a tested inbox, editable CMS, hosting, DNS, HTTPS, search checks, approval and handover. Keep project records private.
+
+
 Updated December 17, 2026 (Asia/Manila). Read the status and next pickup below, then the [approved project plan](PROJECT_PLAN.md).
 
 ## Status on 2026-12-17 (start here)

@@ -1,31 +1,22 @@
 # Marah Core and Flow: shared Codex / Claude handoff
 
-Updated: 2026-12-15 (Asia/Manila). Read this first, then the "Next pickup" list.
+Updated December 17, 2026 (Asia/Manila). Read the status and next pickup below, then the [approved project plan](PROJECT_PLAN.md).
 
-## Status on 2026-12-15 (start here)
+## Status on 2026-12-17 (start here)
 
-The project has moved from samples to a real build.
-
-- **Marah chose the Starter package and signed the agreement.** Build only the Starter site: **one scrolling page, up to 6 sections, up to 12 images and 1,200 words, one inquiry form plus a link to her existing booking tool.** Standard, Serene and Copper Teal stay online as samples only; do not extend them.
-- **Marvin cleared the start of work.** He confirmed Serene and Copper Teal were two colorways of one design Marah saw. He requested five fresh Starter previews. That supersedes the earlier three-preview pickup note in AGENTS.md. Keep all older samples intact.
-- **Five fresh previews are ready for review.** The remaining decision is which design Marah wants to develop. Revisions within the selected direction and Starter scope are unlimited until approval.
-- **Also promised:** a simple content editor (CMS) for her classes, schedule, prices and photos at no subscription cost; desktop and mobile layouts; search basics (titles, descriptions, image alt text, sitemap, Google Search Console once she grants access); connecting her domain with HTTPS; launch checks of every link and the form; a 30-minute handover. Anything else (extra pages, booking calendar setup, payments, newsletter, copywriting, logo) is paid extra: tell Marvin, do not build it.
-- **Her real content has arrived.** Marvin's private copy of her questionnaire is outside this public repo, on his computer at `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/client/questionnaire-answers.md` (PDF beside it). Use it for the copy. Summary of what it says:
-  - Site name "Marah | Core & Flow". She teaches **yoga and Mat Pilates** in the **San Gabriel Valley, California**: private 1-on-1 (in-home or private studio) and small groups.
-  - 7 years teaching yoga, 3 years Mat Pilates, 200-hour Ashtanga-Vinyasa training, Registered Yoga Teacher (RYT) with Yoga Alliance.
-  - Visitors should send a message or booking inquiry first. Availability Monday to Saturday, 7am to 7pm.
-  - Photos come from her Instagram and Facebook and her phone; she will send her logo.
-  - Style: warm, grounding, calm, welcoming; not clinical or flashy. Colors: warm cream / ivory and soft beige backgrounds, espresso / warm brown text and accents, light sage green, muted blush pink accent.
-- **Contact details:** her inquiry email and social handles are in the questionnaire. Put them on the site only when building her real Starter page, not in this handoff. No domain yet.
-- **Do not commit private documents.** The proposal, agreement, invoices, payment details and Marvin's address live only in Marvin's project folder, never in this public repo.
+- Marvin approved the Starter development plan. Marah has received and acknowledged the five [preview designs](previews/). Her preferred number and revisions are still outstanding. Production remains on hold.
+- The latest private asset review found 11 practice photographs and one logo. Keep the source files private until selection and publication rights are confirmed. Do not request the whole collection again.
+- The newer social account supplied for the site differs from the earlier photo-source account. Check the private record before using any contact details. An exact Facebook URL, booking method, domain and public email preference remain open.
+- Current work changes documentation only. The gallery and all five previews returned HTTP 200 and matched the corresponding HTML at revision `81e99c1`. Original, Serene, Copper Teal and Standard remain examples only.
+- The [project plan](PROJECT_PLAN.md) supersedes earlier pickup instructions. The historical sections below describe sample work. Their placeholder schedules, reviews, prices, venues and unsupported claims must stay out of production.
 
 ## Update by Claude, 2026-12-14
 
 - Client facts changed: Marah lives in **California, USA**, not Canada. Her site is **Marah Core and Flow**.
 - Canonical pages now say California and the US: titles, eyebrow, About copy, US dollar prices, American Red Cross, en-US, US spelling ("practice", "favorite"). Placeholder park is "Lakeside Park". Logo reads "Marah / Core & flow".
-- Second pass the same day: American English throughout ("Inquire", "inquiry", "Center"; anchors are now `#inquire` on Starter and `#inquiry` on Standard Contact, with CSS and JS renamed to match). Marah has not supplied a domain, email or social handles yet, so those show "To be confirmed". Do not invent them.
+- Second pass the same day: American English throughout ("Inquire", "inquiry", "Center"; anchors are now `#inquire` on Starter and `#inquiry` on Standard Contact, with CSS and JS renamed to match). The samples show “To be confirmed” for domain and contact information. Use the current private record for the production decisions.
 - `design/index.html` and `design/preview.html` were edited by hand to match (brand, California, en-US).
-- The canonical source on Claude's side is `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/site` (Standard pages built by `src/build_standard.py`). Its `src/deploy.sh` now resets to origin/main, copies site/ over it without deleting anything, runs `tools/build-color-samples.py`, then pushes. Codex's headline, hub links and colour-link CSS were ported into that source first.
+- Claude maintains a separate sample source with Standard pages built by `src/build_standard.py`. Its `src/deploy.sh` now resets to origin/main, copies site/ over it without deleting anything, runs `tools/build-color-samples.py`, then pushes. Codex's headline, hub links and colour-link CSS were ported into that source first.
 - Word counts after the change: Starter 663 / 1,200, Standard 1,957 / 2,500.
 
 ## Implemented by Codex
@@ -41,7 +32,7 @@ The project has moved from samples to a real build.
 
 ## Source of truth and exact palettes
 
-Reference on this computer: `C:/Users/Marvi/Documents/Kingmaker-Style-Guide.pdf`.
+Reference workbook: Kingmaker Style Guide.
 
 **Serenity, page 17:** `#F7CBCA`, `#DDD3D3`, `#F1F7F7`, `#D5E5E5`, `#BDD7D8`, `#5D6B6B`.
 
@@ -69,10 +60,10 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 
 ## Next pickup (Codex or Claude)
 
-1. Marvin shares the [comparison gallery](https://griselbrand-sys.github.io/marah-yoga-samples/previews/) and collects one preferred direction and a consolidated change list. Do not assume approval or that these are the contractual replacement round.
-2. Request original logo files, up to 12 approved photos, permission to show any students, existing booking URL, domain choice, approved public contact links, and any schedule or pricing updates. Ask for account invitations when needed. Keep all private responses outside Git.
-3. Build the selected single production page. Connect the inquiry service and existing booking link, confirm privacy copy, configure the subscription-free editor, complete search and domain setup, test delivery and links, and arrange handover. Never use live inquiry data to test.
-4. Keep this handoff current. Separately update the private project through the paired tracker workflow.
+1. Check privately for Marah’s selection and one feedback list. Preserve the five previews and earlier examples. Do not assume a replacement set has been requested or used.
+2. Confirm the hero photo, permission to publish, time zone, optional rates, contact visibility, booking method, domain and whether another business site exists. Do not treat a social profile as a domain.
+3. Agree on an independent production source, hosting, inquiry delivery, CMS and backups. Do not reuse sample deployment commands for production. Build only when the client has selected a direction.
+4. Follow the [acceptance checks](PROJECT_PLAN.md#production-roadmap-and-acceptance-checks). Update this handoff and the private project after material changes. Keep credentials, source assets, private links and client records outside Git.
 
 ## Starter preview delivery, 2026-12-15
 
@@ -89,7 +80,7 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 - Local checks in Edge at 1440 × 900 and 390 × 844 included visual review of opening and full-page screenshots, links and fragment targets, image loading, JavaScript errors, overflow, 44px targets, keyboard focus, menu and accordion controls, gallery controls, form validation and demo submission. Axe WCAG A/AA checks passed. Sampled background pixels behind text on all Open Air slides after strengthening mobile contrast. Additional width checks at 320, 768, 1001 and 1280px passed.
 - GitHub Pages deployed `56688a6` from main. The gallery and all five URLs returned HTTP 200 with HTML matching the local build. A shared stock image returned a transient 503 during the first browser pass. The image returned 200 on recheck and the full live browser suite passed on rerun. Both staged and working tree `git diff --check` passed.
 
-## Earlier pickup notes (color samples, still valid for how the repo works)
+## Historical color sample workflow
 
 1. Read this file, inspect the actual diff and preview BOTH colorways at desktop/mobile sizes, in light and dark.
 2. Review headline tone and color balance; preserve the new headline unless the user requests another line. Two alternates, if needed: "A softer pace. A steadier you." / "Breathe deeply. Move gently."
@@ -105,7 +96,7 @@ Ramp extensions are explicitly identified in CSS. Do not assume the PDF's "contr
 - Serene website: https://griselbrand-sys.github.io/marah-yoga-samples/serene/
 - Copper Teal website: https://griselbrand-sys.github.io/marah-yoga-samples/copper-teal/
 - Color review (after this revision is published): https://griselbrand-sys.github.io/marah-yoga-samples/design/
-- Claude's working copy: `D:/Projects/CLIENT PROJECTS/Websites/001-Marah-Yoga-2026-Claude/.deploy` (a clone of this repo). Its sources in `site/` and `src/` mirror the canonical pages here; this repo is the source of truth.
+- Claude maintains a separate sample source and checkout. Coordinate sample edits before deployment to avoid overwriting work.
 
 ## Verification and publication
 

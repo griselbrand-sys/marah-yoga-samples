@@ -1,10 +1,10 @@
 # Marah Core and Flow: shared Codex / Claude handoff
 
-## December 21, 2026 · Current review
+## December 23, 2026 · Current review
 
 Marah selected Open Air. The [responsive review](open-air/) uses eight approved photographs and the supplied logo. The preview is public with noindex and a demonstration form. Keep it separate from the original samples and production. Review the client feedback before launch. The older status below is historical.
 
-The review uses five updated photos and names Yoga Philippines for the 200-hour teacher training. Student quotes can fit in Meet Marah once supplied and approved for publication. Keep the page within six sections.
+The review uses five updated photos and names Yoga Philippines for the 200-hour teacher training. Seven approved five-star reviews now appear in the [student review carousel](open-air/#reviews) below the bio. Preserve the credits, manual controls and swipe navigation. Hosting is undecided. Keep the page within six sections.
 
 Use message-based scheduling for now. Connect an existing booking link if supplied. Production still needs a tested inbox, editable CMS, hosting, DNS, HTTPS, search checks, approval and handover. Keep project records private.
 

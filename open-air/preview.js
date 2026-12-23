@@ -32,3 +32,34 @@ document.querySelectorAll('[data-choice]').forEach(link=>link.addEventListener('
  form.querySelector('select').value=link.dataset.choice;
  statusLine.textContent='';
 }));
+
+const track = document.getElementById('quotes');
+const controls = document.querySelector('.review-nav');
+const cards = [...track.children];
+const updateReviewStatus = () => {
+  const step = cards[0].getBoundingClientRect().width;
+  const visible = Math.round(track.clientWidth / step);
+  const first = Math.round(track.scrollLeft / step);
+  const last = Math.min(first + visible, cards.length);
+  const range = visible === 1 ? first + 1 : `${first + 1}–${last}`;
+  const counter = controls.querySelector('[role=status]');
+  const text = `${range} of ${cards.length}`;
+  if (counter.textContent !== text) counter.textContent = text;
+  return {step, first, end:cards.length - visible};
+};
+function moveReview(direction) {
+  const {step, first, end} = updateReviewStatus();
+  const target = (first + direction + end + 1) % (end + 1);
+  track.scrollTo({left:target * step, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+}
+controls.hidden = false;
+controls.querySelectorAll('button').forEach((button,i) =>
+  button.addEventListener('click', () => moveReview(i ? 1 : -1)));
+track.addEventListener('keydown', event => {
+  if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  moveReview(event.key === 'ArrowRight' ? 1 : -1);
+});
+track.addEventListener('scroll', updateReviewStatus, {passive:true});
+new ResizeObserver(updateReviewStatus).observe(track);
+updateReviewStatus();
